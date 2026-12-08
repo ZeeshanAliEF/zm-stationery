@@ -1,0 +1,1 @@
+VS2022 me ZeeshanStoreWeb.sln kholo > F5 dabao > Browser me site khul jayegi. Sirf design hai, koi database nahi.
